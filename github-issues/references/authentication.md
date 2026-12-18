@@ -41,6 +41,8 @@ gh auth login --hostname github.com --web
 Откройте на GitHub **Settings → Developer settings → Personal access tokens**. 
 
 <img width="394" height="748" alt="GitHub Settings" src="https://github.com/user-attachments/assets/25e65c14-57e3-4c8c-8004-9de5457ce8c8" />
+<img width="347" height="727" alt="Developer Settings" src="https://github.com/user-attachments/assets/f0906bb8-6800-4626-8860-7d9bd702e82c" />
+
 
 В разделе **Fine-grained tokens** нажмите **Generate new token**; в разделе **Tokens (classic)** выберите **Generate new token (classic)**. Задайте название и срок действия.
 
