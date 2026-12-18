@@ -14,8 +14,6 @@
 
 ## Как подключить GitHub
 
-Чтобы он смог опубликовать текст от вашего имени, [настройте доступ к GitHub](github-issues/references/authentication.md).
-
-При подключении через браузер отдельный токен создавать не нужно.
+Чтобы агент мог публиковать от вашего имени, [подключите свой аккаунт GitHub](github-issues/references/authentication.md).
 
 Для работы через терминал см. [команды и проверку без публикации](github-issues/references/operations.md).
