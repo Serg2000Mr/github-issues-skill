@@ -15,5 +15,5 @@ description: Use when a user wants to report a bug, request a feature, look for 
 
 Читай справку только по необходимости:
 
-- [Доступ к GitHub](references/authentication.md) — если нет авторизованного подключения или не хватает прав.
+- [Доступ к GitHub](references/authentication.md) — если нужно подключиться или уточнить права. Для входа через `gh` предупреди пользователя, что откроется окно GitHub, затем сам запусти вход. Пользователь завершит его в браузере.
 - [Работа с issue](references/operations.md) — если нужны команды CLI, подсказки по черновику или разбор ошибки отправки.
